@@ -1,0 +1,293 @@
+{
+  "meta": {
+    "title": "Caio Sousa | Desenvolvedor Full Stack Sênior",
+    "description": "Portfolio de Caio Sousa — Desenvolvedor Full Stack Sênior especializado em React.js, Next.js, Node.js e TypeScript."
+  },
+  "common": {
+    "language": "Idioma",
+    "switchToPortuguese": "PT",
+    "switchToEnglish": "EN"
+  },
+  "nav": {
+    "brand": "Caio Sousa",
+    "downloadResume": "Baixar currículo",
+    "items": [
+      { "id": "inicio", "label": "Início" },
+      { "id": "sobre", "label": "Sobre" },
+      { "id": "experiencia", "label": "Experiência" },
+      { "id": "projetos", "label": "Projetos" },
+      { "id": "cursos", "label": "Cursos" },
+      { "id": "contato", "label": "Contato" }
+    ]
+  },
+  "hero": {
+    "greeting": "Olá, eu sou",
+    "name": "Caio Sousa",
+    "role": "Desenvolvedor Full Stack Sênior",
+    "description": "Desenvolvo aplicações web modernas, escaláveis e de alta performance com React.js, Next.js, Node.js e TypeScript.",
+    "ctaProjects": "Ver projetos",
+    "ctaResume": "Baixe um currículo",
+    "social": {
+      "linkedin": "LinkedIn",
+      "github": "GitHub",
+      "email": "E-mail",
+      "whatsapp": "WhatsApp"
+    }
+  },
+  "about": {
+    "title": "Sobre",
+    "titleHighlight": "mim",
+    "paragraphs": [
+      "Desenvolvedor Full Stack Sênior com mais de 5 anos de experiência especializada na construção de aplicações web de alta performance, escalabilidade e arquiteturas modernas. Sólida expertise no ecossistema JavaScript/TypeScript (React.js, Next.js, Node.js) e integração com ecossistemas robustos em Java.",
+      "Histórico comprovado no desenvolvimento de APIs REST eficientes, arquitetura de microfrontends, componentização avançada e implementação de esteiras de CI/CD em ambientes de nuvem. Atuação estratégica em produtos digitais de alta complexidade nos segmentos de seguros, tecnologia e saúde."
+    ],
+    "stats": [
+      { "value": "5+", "label": "Anos de experiência" },
+      { "value": "5", "label": "Empresas em meu histórico" },
+      { "value": "7+", "label": "Projetos em destaque" }
+    ],
+    "techStackTitle": "Stack principal",
+    "techStack": [
+      { "name": "JavaScript" },
+      { "name": "TypeScript" },
+      { "name": "React" },
+      { "name": "Next.js" },
+      { "name": "HTML5" },
+      { "name": "CSS3" },
+      { "name": "Redux" },
+      { "name": "React Native" },
+      { "name": "Storybook" },
+      { "name": "Node.js" },
+      { "name": "Java" },
+      { "name": "PostgreSQL" },
+      { "name": "MongoDB" },
+      { "name": "Fastify" },
+      { "name": "Git" },
+      { "name": "GitHub" }
+    ]
+  },
+  "skills": {
+    "title": "Habilidades",
+    "titleHighlight": "",
+    "categories": [
+      {
+        "name": "Frontend",
+        "items": [
+          "React.js",
+          "Next.js",
+          "TypeScript",
+          "JavaScript",
+          "HTML5",
+          "CSS3",
+          "Tailwind CSS",
+          "Styled Components",
+          "Zustand",
+          "Redux",
+          "Effector",
+          "Storybook"
+        ]
+      },
+      {
+        "name": "Backend",
+        "items": [
+          "Node.js",
+          "Fastify",
+          "NestJS",
+          "Express",
+          "Java",
+          "APIs REST",
+          "PostgreSQL",
+          "MySQL",
+          "MongoDB",
+          "Prisma ORM",
+          "Modelagem de Dados"
+        ]
+      },
+      {
+        "name": "Ferramentas",
+        "items": [
+          "Git / GitHub",
+          "Docker",
+          "Jest",
+          "GCP",
+          "CI/CD",
+          "VS Code",
+          "ESLint",
+          "Prettier",
+          "Figma"
+        ]
+      },
+      {
+        "name": "Outros",
+        "items": [
+          "Microfrontends",
+          "Clean Code",
+          "Code Review",
+          "Trabalho em equipe",
+          "Metodologias ágeis"
+        ]
+      }
+    ]
+  },
+  "experience": {
+    "title": "Experiência",
+    "titleHighlight": "Profissional",
+    "groupNotes": {
+      "azul-seguros": "Mesma empresa · antes terceirizado via Pixter, depois contratação direta"
+    },
+    "items": [
+      {
+        "company": "R.evolution Club",
+        "role": "Desenvolvedor Full Stack Sênior (PJ)",
+        "period": "03/2025 - Atual",
+        "context": "Plataforma digital voltada para o ecossistema de bem-estar, saúde e qualidade de vida.",
+        "highlights": [
+          "Liderança técnica no desenvolvimento, manutenção e evolução arquitetural de aplicações web escaláveis utilizando React.js, TypeScript e Node.js com Fastify.",
+          "Arquitetura e modelagem de banco de dados utilizando Prisma ORM e PostgreSQL, garantindo alta performance em consultas e consistência de dados.",
+          "Construção de APIs REST eficientes e integração de serviços terceiros voltados para a gestão de conteúdos, eventos e fluxos de serviços digitais.",
+          "Desenvolvimento de interfaces responsivas pixel-perfect com foco em reuso através de componentização avançada e ótimas práticas de UX.",
+          "Execução de code reviews rigorosos, otimização de performance em rotas críticas e refatoração preventiva de código legado."
+        ],
+        "technologies": "React.js, TypeScript, Node.js, Fastify, Prisma ORM, PostgreSQL, APIs REST, Git"
+      },
+      {
+        "company": "Deal",
+        "role": "Desenvolvedor Full Stack Sênior (CLT)",
+        "period": "04/2025 - 05/2026",
+        "context": "Consultoria global de tecnologia atuando em projetos de grande porte.",
+        "highlights": [
+          "Desenvolvimento e governança de aplicações web robustas focadas em performance e Core Web Vitals com React.js, Next.js e TypeScript.",
+          "Implementação de arquitetura de Microfrontends para garantir a modularização das frentes de produto, permitindo deploys independentes e desacoplados.",
+          "Gerenciamento de estados complexos em aplicações de larga escala utilizando Zustand e Redux.",
+          "Atuação pontual e estratégica no ecossistema backend com Java, apoiando na sustentação de serviços legados e validação de regras de negócio complexas.",
+          "Colaboração ativa em squads cross-functional (Produto, Design, QA e Backend) sob metodologias ágeis para refinar entregas de alto valor."
+        ],
+        "technologies": "React.js, Next.js, TypeScript, Java, Zustand, Redux, Microfrontends, APIs REST, HTML5, CSS3, Git"
+      },
+      {
+        "company": "Azul Seguros",
+        "role": "Desenvolvedor Frontend Sênior",
+        "period": "02/2024 - 02/2025",
+        "groupId": "azul-seguros",
+        "groupLabel": "Azul Seguros",
+        "groupPeriod": "03/2022 - 02/2025",
+        "context": "Produto \"Azul por Assinatura\" (Parceria Azul Seguros e Itaú).",
+        "highlights": [
+          "Engenharia de frontend focada nas jornadas críticas de simulação, contratação e área logada do cliente usando React.js e TypeScript.",
+          "Desenvolvimento de Landing Pages de alta conversão com Next.js, aplicando técnicas avançadas de SEO técnico, renderização híbrida e responsividade.",
+          "Criação e manutenção preventiva da biblioteca interna de componentes reutilizáveis documentada via Storybook.",
+          "Desenvolvimento e integração de rotas com Java no backend, ajustando APIs REST para os novos fluxos de checkout e regras de seguros.",
+          "Manutenção de esteiras automatizadas de CI/CD em ambiente Google Cloud Platform (GCP), garantindo a qualidade de código com testes em Jest."
+        ],
+        "technologies": "Java, React.js, Next.js, TypeScript, Effector, Styled Components, Storybook, Jest, APIs REST, GCP, CI/CD, Git"
+      },
+      {
+        "company": "Azul Seguros",
+        "role": "Desenvolvedor Frontend Pleno",
+        "period": "03/2022 - 02/2024",
+        "groupId": "azul-seguros",
+        "badge": "via Pixter",
+        "context": "Produto \"Azul por Assinatura\" (Parceria Azul Seguros e Itaú).",
+        "highlights": [
+          "Construção e evolução contínua das jornadas digitais de seguros, reduzindo fricções no fluxo de contratação do usuário final com React e TypeScript.",
+          "Desenvolvimento focado em indexação orgânica de landing pages utilizando os recursos de SSR/SSG do Next.js.",
+          "Consumo escalável de APIs RESTful estruturando dados complexos vindos do backend para renderização dinâmica em tela.",
+          "Implementação de testes unitários com Jest para garantir estabilidade e evitar quebras em produção durante atualizações nos fluxos.",
+          "Gestão de dependências e versionamento de código em um ecossistema complexo multi-repo com Git e pipelines de integração contínua."
+        ],
+        "technologies": "React.js, Next.js, TypeScript, Effector, Styled Components, Storybook, Jest, APIs REST, GCP, CI/CD, Git"
+      }
+    ]
+  },
+  "previousExperience": {
+    "items": [
+      {
+        "company": "IBM",
+        "role": "Desenvolvedor Frontend Pleno",
+        "period": "04/2021 - 11/2021",
+        "highlights": [
+          "Sustentação e evolução de aplicações web corporativas globais.",
+          "Criação de interfaces modernas com React.js, Next.js e TypeScript, gerenciamento de estado com Redux, componentização com Storybook e testes automatizados com Jest."
+        ],
+        "technologies": "React.js, Next.js, TypeScript, Redux, Storybook, Jest"
+      },
+      {
+        "company": "OSAS",
+        "role": "Desenvolvedor Frontend Júnior",
+        "period": "09/2020 - 03/2021",
+        "highlights": [
+          "Criação, deploy e manutenção corretiva do aplicativo TruckerPay focado no setor de logística, utilizando React Native para mobile, React.js para painéis administrativos e consumo ativo de APIs REST."
+        ],
+        "technologies": "React Native, React.js, APIs REST"
+      }
+    ]
+  },
+  "projects": {
+    "title": "Projetos em",
+    "titleHighlight": "Destaque",
+    "viewProject": "Visitar site",
+    "viewCode": "GitHub",
+    "empty": "Nenhum projeto cadastrado ainda.",
+    "items": [
+      {
+        "title": "R.evolution Club",
+        "description": "Plataforma digital de bem-estar, saúde e qualidade de vida. Atuação full stack em aplicações escaláveis, APIs REST e integrações de serviços.",
+        "tags": ["React.js", "TypeScript", "Node.js", "Fastify", "Prisma", "PostgreSQL"],
+        "deployUrl": "https://revolutionclub.com.br/",
+        "imageUrl": "/projects/revolution.jpg",
+        "imageAlt": "Preview do site R.evolution Club"
+      },
+      {
+        "title": "Azul por Assinatura",
+        "description": "Seguro auto por assinatura em parceria Azul Seguros e Itaú. Jornadas de simulação, contratação, área logada e landing pages de alta conversão.",
+        "tags": ["React.js", "Next.js", "TypeScript", "Storybook", "Jest", "GCP"],
+        "deployUrl": "https://assinatura.azulseguros.com.br/",
+        "imageUrl": "/projects/azul-assinatura.jpg",
+        "imageAlt": "Preview do site Azul por Assinatura"
+      },
+      {
+        "title": "Auto Fácil Itaú",
+        "description": "Seguro auto mensal para clientes Itaú com condições especiais. Desenvolvimento de fluxos digitais de cotação e contratação com foco em performance.",
+        "tags": ["React.js", "Next.js", "TypeScript", "Java", "APIs REST"],
+        "deployUrl": "https://autofacilitau.azulseguros.com.br/",
+        "imageUrl": "/projects/auto-facil-itau.jpg",
+        "imageAlt": "Preview do site Auto Fácil Itaú"
+      }
+    ]
+  },
+  "education": {
+    "title": "Cursos e",
+    "titleHighlight": "Formação",
+    "items": [
+      {
+        "title": "Tecnólogo em Análise e Desenvolvimento de Sistemas",
+        "institution": "Estácio EAD",
+        "status": "Concluído"
+      },
+      {
+        "title": "Curso Web Moderno Completo",
+        "institution": "Udemy",
+        "duration": "React.js, Next.js, TypeScript, Node.js, Redux e Tailwind CSS",
+        "status": "Concluído"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Vamos trabalhar juntos?",
+    "description": "Estou sempre aberto a novas ideias e oportunidades. Entre em contato!",
+    "phone": "Telefone",
+    "phoneValue": "(11) 95582-2375",
+    "email": "E-mail",
+    "emailValue": "caiol.sousadw@gmail.com",
+    "linkedin": "LinkedIn",
+    "linkedinValue": "linkedin.com/in/caio-sousa-8a0b1a222",
+    "github": "GitHub",
+    "githubValue": "github.com/CLSCaio",
+    "whatsapp": "WhatsApp",
+    "resume": "Currículo",
+    "sendMessage": "Enviar mensagem"
+  },
+  "footer": {
+    "rights": "© 2026 Caio Sousa. Todos os direitos reservados."
+  }
+}
