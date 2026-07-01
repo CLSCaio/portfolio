@@ -13,6 +13,7 @@ import { SocialLink } from "@/components/portfolio/social-link";
 import { Button } from "@/components/ui/button";
 import { EXTERNAL_LINKS, SECTION_IDS } from "@/constants/sections";
 import { useLocale } from "@/hooks/use-locale";
+import { handleSectionNav } from "@/utils/smooth-scroll";
 
 export function HeroSection() {
   const { texts } = useLocale();
@@ -46,7 +47,12 @@ export function HeroSection() {
             <Button
               size="lg"
               className="bg-primary text-primary-foreground hover:bg-primary/90"
-              render={<Link href={`#${SECTION_IDS.projects}`} />}
+              render={
+                <Link
+                  href={`#${SECTION_IDS.projects}`}
+                  onClick={(e) => handleSectionNav(e, SECTION_IDS.projects)}
+                />
+              }
             >
               {hero.ctaProjects}
               <ArrowRight className="size-4" />

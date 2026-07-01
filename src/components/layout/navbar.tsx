@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import { EXTERNAL_LINKS } from "@/constants/sections";
 import { useLocale } from "@/hooks/use-locale";
 import { cn } from "@/lib/utils";
+import { handleSectionNav } from "@/utils/smooth-scroll";
 
 export function Navbar() {
   const { texts, locale, toggleLocale } = useLocale();
@@ -14,7 +15,11 @@ export function Navbar() {
   return (
     <header className="sticky top-0 z-50 border-b border-border/60 bg-background/80 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6 lg:px-8">
-        <Link href="#inicio" className="flex items-center gap-2 font-semibold text-foreground">
+        <Link
+          href="#inicio"
+          onClick={(e) => handleSectionNav(e, "inicio")}
+          className="flex items-center gap-2 font-semibold text-foreground"
+        >
           <span className="text-primary">&lt;/&gt;</span>
           {nav.brand}
         </Link>
@@ -24,6 +29,7 @@ export function Navbar() {
             <Link
               key={item.id}
               href={`#${item.id}`}
+              onClick={(e) => handleSectionNav(e, item.id)}
               className="text-sm text-muted-foreground transition-colors hover:text-primary"
             >
               {item.label}
