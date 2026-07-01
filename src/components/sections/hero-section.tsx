@@ -11,13 +11,14 @@ import { AtomGraphic } from "@/components/portfolio/atom-graphic";
 import { SectionContainer } from "@/components/portfolio/section-container";
 import { SocialLink } from "@/components/portfolio/social-link";
 import { Button } from "@/components/ui/button";
-import { EXTERNAL_LINKS, SECTION_IDS } from "@/constants/sections";
+import { EXTERNAL_LINKS, getResumePath, SECTION_IDS } from "@/constants/sections";
 import { useLocale } from "@/hooks/use-locale";
 import { handleSectionNav } from "@/utils/smooth-scroll";
 
 export function HeroSection() {
-  const { texts } = useLocale();
+  const { texts, locale } = useLocale();
   const { hero } = texts;
+  const resumePath = getResumePath(locale);
 
   return (
     <SectionContainer
@@ -64,7 +65,7 @@ export function HeroSection() {
               className="border-primary/40 bg-transparent text-primary hover:bg-primary/10"
               render={
                 <Link
-                  href={EXTERNAL_LINKS.resume}
+                  href={resumePath}
                   target="_blank"
                   rel="noopener noreferrer"
                 />

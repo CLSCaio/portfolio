@@ -8,7 +8,7 @@ import {
   WhatsappIcon,
 } from "@/components/icons/brand-icons";
 import { Button } from "@/components/ui/button";
-import { EXTERNAL_LINKS, SECTION_IDS } from "@/constants/sections";
+import { EXTERNAL_LINKS, getResumePath, SECTION_IDS } from "@/constants/sections";
 import { SectionContainer } from "@/components/portfolio/section-container";
 import { useLocale } from "@/hooks/use-locale";
 import { cn } from "@/lib/utils";
@@ -41,8 +41,9 @@ const contactButtons = [
 ] as const;
 
 export function ContactSection() {
-  const { texts } = useLocale();
+  const { texts, locale } = useLocale();
   const { contact } = texts;
+  const resumePath = getResumePath(locale);
 
   const labels: Record<(typeof contactButtons)[number]["key"], string> = {
     linkedin: contact.linkedin,
@@ -80,7 +81,7 @@ export function ContactSection() {
             className="min-w-[140px] border-primary/40 text-primary hover:bg-primary/10"
             render={
               <Link
-                href={EXTERNAL_LINKS.resume}
+                href={resumePath}
                 target="_blank"
                 rel="noopener noreferrer"
               />

@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { Download, Languages } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { EXTERNAL_LINKS } from "@/constants/sections";
+import { getResumePath } from "@/constants/sections";
 import { useLocale } from "@/hooks/use-locale";
 import { cn } from "@/lib/utils";
 import { handleSectionNav } from "@/utils/smooth-scroll";
@@ -11,6 +11,7 @@ import { handleSectionNav } from "@/utils/smooth-scroll";
 export function Navbar() {
   const { texts, locale, toggleLocale } = useLocale();
   const { nav, common } = texts;
+  const resumePath = getResumePath(locale);
 
   return (
     <header className="sticky top-0 z-50 border-b border-border/60 bg-background/80 backdrop-blur-md">
@@ -57,7 +58,7 @@ export function Navbar() {
             )}
             render={
               <Link
-                href={EXTERNAL_LINKS.resume}
+                href={resumePath}
                 target="_blank"
                 rel="noopener noreferrer"
               />
