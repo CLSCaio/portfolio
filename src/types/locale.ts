@@ -19,8 +19,9 @@ export type ExperienceItem = {
 };
 
 export type StatItem = {
-  value: string;
   label: string;
+  value?: string;
+  source?: "companies" | "projects";
 };
 
 export type TechStackItem = {

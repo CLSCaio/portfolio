@@ -1,21 +1,21 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
-import textPtBr from "@/locales/text_pt_br.json";
+import { Outfit, Space_Grotesk } from "next/font/google";
+import textUsa from "@/locales/text_usa.json";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const outfit = Outfit({
+  variable: "--font-outfit",
   subsets: ["latin"],
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const spaceGrotesk = Space_Grotesk({
+  variable: "--font-space-grotesk",
   subsets: ["latin"],
 });
 
 export const metadata: Metadata = {
-  title: textPtBr.meta.title,
-  description: textPtBr.meta.description,
+  title: textUsa.meta.title,
+  description: textUsa.meta.description,
 };
 
 export default function RootLayout({
@@ -25,8 +25,8 @@ export default function RootLayout({
 }>) {
   return (
     <html
-      lang="pt-BR"
-      className={`${geistSans.variable} ${geistMono.variable} h-full`}
+      lang="en-US"
+      className={`${outfit.variable} ${spaceGrotesk.variable} h-full`}
     >
       <body className="min-h-full">{children}</body>
     </html>

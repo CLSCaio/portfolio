@@ -1,25 +1,26 @@
 "use client";
 
 import Link from "next/link";
-import { Download, Languages } from "lucide-react";
+import { Download } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { LocaleSwitcher } from "@/components/layout/locale-switcher";
 import { getResumePath } from "@/constants/sections";
 import { useLocale } from "@/hooks/use-locale";
 import { cn } from "@/lib/utils";
 import { handleSectionNav } from "@/utils/smooth-scroll";
 
 export function Navbar() {
-  const { texts, locale, toggleLocale } = useLocale();
-  const { nav, common } = texts;
+  const { texts, locale } = useLocale();
+  const { nav } = texts;
   const resumePath = getResumePath(locale);
 
   return (
     <header className="sticky top-0 z-50 border-b border-border/60 bg-background/80 backdrop-blur-md">
-      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6 lg:px-0">
         <Link
           href="#inicio"
           onClick={(e) => handleSectionNav(e, "inicio")}
-          className="flex items-center gap-2 font-semibold text-foreground"
+          className="flex items-center gap-2 font-heading font-semibold text-foreground"
         >
           <span className="text-primary">&lt;/&gt;</span>
           {nav.brand}
@@ -38,18 +39,8 @@ export function Navbar() {
           ))}
         </nav>
 
-        <div className="flex items-center gap-2">
-          <Button
-            variant="outline"
-            size="sm"
-            onClick={toggleLocale}
-            className="border-border bg-transparent hover:border-primary/50 hover:bg-primary/10"
-            aria-label={common.language}
-          >
-            <Languages className="size-4" />
-            {locale === "pt-BR" ? common.switchToEnglish : common.switchToPortuguese}
-          </Button>
-
+        <div className="flex items-center gap-3">
+          <LocaleSwitcher />
           <Button
             variant="outline"
             size="sm"

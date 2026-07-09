@@ -47,6 +47,7 @@ export const TECH_STACK_ICONS: Record<string, TechStackIconConfig> = {
   },
   Fastify: {
     src: `${DEVICON_CDN}/fastify/fastify-original.svg`,
+    className: "brightness-0 invert",
   },
   Git: {
     src: `${DEVICON_CDN}/git/git-original.svg`,

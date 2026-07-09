@@ -35,7 +35,7 @@ export function HeroSection() {
             <h1 className="text-4xl font-bold tracking-tight text-foreground sm:text-5xl lg:text-6xl">
               {hero.name}
             </h1>
-            <p className="text-2xl font-semibold text-primary sm:text-3xl">
+            <p className="font-heading text-2xl font-semibold text-primary sm:text-3xl">
               {hero.role}
             </p>
           </div>

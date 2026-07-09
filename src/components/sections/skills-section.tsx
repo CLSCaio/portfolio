@@ -10,7 +10,7 @@ export function SkillsSection() {
   const { skills } = texts;
 
   return (
-    <SectionContainer className="pt-0">
+    <SectionContainer className="pt-24 sm:pt-28">
       <SectionHeader
         title={skills.title}
         titleHighlight={skills.titleHighlight}

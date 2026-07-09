@@ -1,5 +1,8 @@
 import type { ExperienceItem } from "@/types/locale";
 
+export const experienceCardClassName =
+  "overflow-hidden rounded-xl border border-primary/30 bg-card";
+
 type ExperienceCardProps = {
   item: ExperienceItem;
   variant?: "default" | "grouped";
@@ -14,16 +17,7 @@ export function ExperienceCard({
   return (
     <div className="p-6">
       <div className="mb-4">
-        {isGrouped ? (
-          <div className="flex flex-wrap items-center gap-2">
-            <h3 className="text-lg font-semibold text-primary">{item.role}</h3>
-            {item.badge ? (
-              <span className="rounded-full border border-primary/30 bg-primary/10 px-2.5 py-0.5 text-xs font-medium text-primary">
-                {item.badge}
-              </span>
-            ) : null}
-          </div>
-        ) : (
+        {!isGrouped ? (
           <>
             <div className="flex flex-wrap items-center gap-2">
               <h3 className="text-xl font-bold text-foreground">
@@ -37,6 +31,15 @@ export function ExperienceCard({
             </div>
             <p className="mt-1 text-sm font-medium text-primary">{item.role}</p>
           </>
+        ) : (
+          <div className="flex flex-wrap items-center gap-2">
+            <p className="text-sm font-medium text-primary">{item.role}</p>
+            {item.badge ? (
+              <span className="rounded-full border border-primary/30 bg-primary/10 px-2.5 py-0.5 text-xs font-medium text-primary">
+                {item.badge}
+              </span>
+            ) : null}
+          </div>
         )}
 
         {item.context ? (

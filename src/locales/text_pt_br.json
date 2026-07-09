@@ -43,8 +43,8 @@
     ],
     "stats": [
       { "value": "5+", "label": "Anos de experiência" },
-      { "value": "5", "label": "Empresas em meu histórico" },
-      { "value": "7+", "label": "Projetos em destaque" }
+      { "source": "companies", "label": "Empresas em meu histórico" },
+      { "source": "projects", "label": "Projetos em destaque" }
     ],
     "techStackTitle": "Stack principal",
     "techStack": [
@@ -124,7 +124,9 @@
           "Clean Code",
           "Code Review",
           "Trabalho em equipe",
-          "Metodologias ágeis"
+          "Metodologias ágeis",
+          "C#",
+          "Unity"
         ]
       }
     ]

@@ -7,12 +7,27 @@ import { StatCard } from "@/components/portfolio/stat-card";
 import { TechStackItem } from "@/components/portfolio/tech-stack-item";
 import { SECTION_IDS } from "@/constants/sections";
 import { useLocale } from "@/hooks/use-locale";
+import type { StatItem } from "@/types/locale";
 
 const statIcons = [Briefcase, Building2, Code2];
 
+function getStatValue(
+  stat: StatItem,
+  companiesCount: number,
+  projectsCount: number,
+): string {
+  if (stat.source === "companies") return String(companiesCount);
+  if (stat.source === "projects") return String(projectsCount);
+  return stat.value ?? "";
+}
+
 export function AboutSection() {
   const { texts } = useLocale();
-  const { about } = texts;
+  const { about, experience, previousExperience, projects } = texts;
+
+  const companiesCount =
+    experience.items.length + previousExperience.items.length;
+  const projectsCount = projects.items.length;
 
   return (
     <SectionContainer id={SECTION_IDS.about} className="bg-surface/50">
@@ -30,13 +45,13 @@ export function AboutSection() {
           ))}
         </div>
 
-        <div className="space-y-4">
+        <div className="flex h-full flex-col justify-center gap-4">
           {about.stats.map((stat, index) => {
             const Icon = statIcons[index] ?? Briefcase;
             return (
               <StatCard
                 key={stat.label}
-                value={stat.value}
+                value={getStatValue(stat, companiesCount, projectsCount)}
                 label={stat.label}
                 icon={<Icon className="size-5" />}
               />

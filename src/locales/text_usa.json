@@ -43,8 +43,8 @@
     ],
     "stats": [
       { "value": "5+", "label": "Years of experience" },
-      { "value": "5", "label": "Companies in my history" },
-      { "value": "7+", "label": "Featured projects" }
+      { "source": "companies", "label": "Companies in my history" },
+      { "source": "projects", "label": "Featured projects" }
     ],
     "techStackTitle": "Main stack",
     "techStack": [
@@ -124,7 +124,9 @@
           "Clean Code",
           "Code Review",
           "Teamwork",
-          "Agile methodologies"
+          "Agile methodologies",
+          "C#",
+          "Unity"
         ]
       }
     ]
