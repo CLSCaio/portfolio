@@ -19,7 +19,7 @@ export function getResumePath(locale: Locale): string {
 }
 
 export const EXTERNAL_LINKS = {
-  linkedin: "https://linkedin.com/in/caio-sousa-8a0b1a222",
+  linkedin: "https://www.linkedin.com/in/caiolimasousa",
   github: "https://github.com/CLSCaio",
   email: "mailto:caiol.sousadw@gmail.com",
   whatsapp: "https://wa.me/5511955822375",

@@ -12,12 +12,30 @@
     "brand": "Caio Sousa",
     "downloadResume": "Baixar currículo",
     "items": [
-      { "id": "inicio", "label": "Início" },
-      { "id": "sobre", "label": "Sobre" },
-      { "id": "experiencia", "label": "Experiência" },
-      { "id": "projetos", "label": "Projetos" },
-      { "id": "cursos", "label": "Cursos" },
-      { "id": "contato", "label": "Contato" }
+      {
+        "id": "inicio",
+        "label": "Início"
+      },
+      {
+        "id": "sobre",
+        "label": "Sobre"
+      },
+      {
+        "id": "experiencia",
+        "label": "Experiência"
+      },
+      {
+        "id": "projetos",
+        "label": "Projetos"
+      },
+      {
+        "id": "cursos",
+        "label": "Cursos"
+      },
+      {
+        "id": "contato",
+        "label": "Contato"
+      }
     ]
   },
   "hero": {
@@ -42,28 +60,69 @@
       "Histórico comprovado no desenvolvimento de APIs REST eficientes, arquitetura de microfrontends, componentização avançada e implementação de esteiras de CI/CD em ambientes de nuvem. Atuação estratégica em produtos digitais de alta complexidade nos segmentos de seguros, tecnologia e saúde."
     ],
     "stats": [
-      { "value": "5+", "label": "Anos de experiência" },
-      { "source": "companies", "label": "Empresas em meu histórico" },
-      { "source": "projects", "label": "Projetos em destaque" }
+      {
+        "value": "5+",
+        "label": "Anos de experiência"
+      },
+      {
+        "source": "companies",
+        "label": "Empresas em meu histórico"
+      },
+      {
+        "source": "projects",
+        "label": "Projetos em destaque"
+      }
     ],
     "techStackTitle": "Stack principal",
     "techStack": [
-      { "name": "JavaScript" },
-      { "name": "TypeScript" },
-      { "name": "React" },
-      { "name": "Next.js" },
-      { "name": "HTML5" },
-      { "name": "CSS3" },
-      { "name": "Redux" },
-      { "name": "React Native" },
-      { "name": "Storybook" },
-      { "name": "Node.js" },
-      { "name": "Java" },
-      { "name": "PostgreSQL" },
-      { "name": "MongoDB" },
-      { "name": "Fastify" },
-      { "name": "Git" },
-      { "name": "GitHub" }
+      {
+        "name": "JavaScript"
+      },
+      {
+        "name": "TypeScript"
+      },
+      {
+        "name": "React"
+      },
+      {
+        "name": "Next.js"
+      },
+      {
+        "name": "HTML5"
+      },
+      {
+        "name": "CSS3"
+      },
+      {
+        "name": "Redux"
+      },
+      {
+        "name": "React Native"
+      },
+      {
+        "name": "Storybook"
+      },
+      {
+        "name": "Node.js"
+      },
+      {
+        "name": "Java"
+      },
+      {
+        "name": "PostgreSQL"
+      },
+      {
+        "name": "MongoDB"
+      },
+      {
+        "name": "Fastify"
+      },
+      {
+        "name": "Git"
+      },
+      {
+        "name": "GitHub"
+      }
     ]
   },
   "skills": {
@@ -202,27 +261,7 @@
     ]
   },
   "previousExperience": {
-    "items": [
-      {
-        "company": "IBM",
-        "role": "Desenvolvedor Frontend Pleno",
-        "period": "04/2021 - 11/2021",
-        "highlights": [
-          "Sustentação e evolução de aplicações web corporativas globais.",
-          "Criação de interfaces modernas com React.js, Next.js e TypeScript, gerenciamento de estado com Redux, componentização com Storybook e testes automatizados com Jest."
-        ],
-        "technologies": "React.js, Next.js, TypeScript, Redux, Storybook, Jest"
-      },
-      {
-        "company": "OSAS",
-        "role": "Desenvolvedor Frontend Júnior",
-        "period": "09/2020 - 03/2021",
-        "highlights": [
-          "Criação, deploy e manutenção corretiva do aplicativo TruckerPay focado no setor de logística, utilizando React Native para mobile, React.js para painéis administrativos e consumo ativo de APIs REST."
-        ],
-        "technologies": "React Native, React.js, APIs REST"
-      }
-    ]
+    "items": []
   },
   "projects": {
     "title": "Projetos em",
@@ -234,7 +273,14 @@
       {
         "title": "R.evolution Club",
         "description": "Plataforma digital de bem-estar, saúde e qualidade de vida. Atuação full stack em aplicações escaláveis, APIs REST e integrações de serviços.",
-        "tags": ["React.js", "TypeScript", "Node.js", "Fastify", "Prisma", "PostgreSQL"],
+        "tags": [
+          "React.js",
+          "TypeScript",
+          "Node.js",
+          "Fastify",
+          "Prisma",
+          "PostgreSQL"
+        ],
         "deployUrl": "https://revolutionclub.com.br/",
         "imageUrl": "/projects/revolution.jpg",
         "imageAlt": "Preview do site R.evolution Club"
@@ -242,7 +288,14 @@
       {
         "title": "Azul por Assinatura",
         "description": "Seguro auto por assinatura em parceria Azul Seguros e Itaú. Jornadas de simulação, contratação, área logada e landing pages de alta conversão.",
-        "tags": ["React.js", "Next.js", "TypeScript", "Storybook", "Jest", "GCP"],
+        "tags": [
+          "React.js",
+          "Next.js",
+          "TypeScript",
+          "Storybook",
+          "Jest",
+          "GCP"
+        ],
         "deployUrl": "https://assinatura.azulseguros.com.br/",
         "imageUrl": "/projects/azul-assinatura.jpg",
         "imageAlt": "Preview do site Azul por Assinatura"
@@ -250,7 +303,13 @@
       {
         "title": "Auto Fácil Itaú",
         "description": "Seguro auto mensal para clientes Itaú com condições especiais. Desenvolvimento de fluxos digitais de cotação e contratação com foco em performance.",
-        "tags": ["React.js", "Next.js", "TypeScript", "Java", "APIs REST"],
+        "tags": [
+          "React.js",
+          "Next.js",
+          "TypeScript",
+          "Java",
+          "APIs REST"
+        ],
         "deployUrl": "https://autofacilitau.azulseguros.com.br/",
         "imageUrl": "/projects/auto-facil-itau.jpg",
         "imageAlt": "Preview do site Auto Fácil Itaú"

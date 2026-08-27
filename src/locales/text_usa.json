@@ -12,12 +12,30 @@
     "brand": "Caio Sousa",
     "downloadResume": "Download resume",
     "items": [
-      { "id": "inicio", "label": "Home" },
-      { "id": "sobre", "label": "About" },
-      { "id": "experiencia", "label": "Experience" },
-      { "id": "projetos", "label": "Projects" },
-      { "id": "cursos", "label": "Courses" },
-      { "id": "contato", "label": "Contact" }
+      {
+        "id": "inicio",
+        "label": "Home"
+      },
+      {
+        "id": "sobre",
+        "label": "About"
+      },
+      {
+        "id": "experiencia",
+        "label": "Experience"
+      },
+      {
+        "id": "projetos",
+        "label": "Projects"
+      },
+      {
+        "id": "cursos",
+        "label": "Courses"
+      },
+      {
+        "id": "contato",
+        "label": "Contact"
+      }
     ]
   },
   "hero": {
@@ -42,28 +60,69 @@
       "Proven track record in developing efficient REST APIs, microfrontend architecture, advanced componentization, and CI/CD pipeline implementation in cloud environments. Strategic work on highly complex digital products in insurance, technology, and healthcare segments."
     ],
     "stats": [
-      { "value": "5+", "label": "Years of experience" },
-      { "source": "companies", "label": "Companies in my history" },
-      { "source": "projects", "label": "Featured projects" }
+      {
+        "value": "5+",
+        "label": "Years of experience"
+      },
+      {
+        "source": "companies",
+        "label": "Companies in my history"
+      },
+      {
+        "source": "projects",
+        "label": "Featured projects"
+      }
     ],
     "techStackTitle": "Main stack",
     "techStack": [
-      { "name": "JavaScript" },
-      { "name": "TypeScript" },
-      { "name": "React" },
-      { "name": "Next.js" },
-      { "name": "HTML5" },
-      { "name": "CSS3" },
-      { "name": "Redux" },
-      { "name": "React Native" },
-      { "name": "Storybook" },
-      { "name": "Node.js" },
-      { "name": "Java" },
-      { "name": "PostgreSQL" },
-      { "name": "MongoDB" },
-      { "name": "Fastify" },
-      { "name": "Git" },
-      { "name": "GitHub" }
+      {
+        "name": "JavaScript"
+      },
+      {
+        "name": "TypeScript"
+      },
+      {
+        "name": "React"
+      },
+      {
+        "name": "Next.js"
+      },
+      {
+        "name": "HTML5"
+      },
+      {
+        "name": "CSS3"
+      },
+      {
+        "name": "Redux"
+      },
+      {
+        "name": "React Native"
+      },
+      {
+        "name": "Storybook"
+      },
+      {
+        "name": "Node.js"
+      },
+      {
+        "name": "Java"
+      },
+      {
+        "name": "PostgreSQL"
+      },
+      {
+        "name": "MongoDB"
+      },
+      {
+        "name": "Fastify"
+      },
+      {
+        "name": "Git"
+      },
+      {
+        "name": "GitHub"
+      }
     ]
   },
   "skills": {
@@ -202,27 +261,7 @@
     ]
   },
   "previousExperience": {
-    "items": [
-      {
-        "company": "IBM",
-        "role": "Mid-level Frontend Developer",
-        "period": "04/2021 - 11/2021",
-        "highlights": [
-          "Maintenance and evolution of global corporate web applications.",
-          "Creation of modern interfaces with React.js, Next.js, and TypeScript, state management with Redux, componentization with Storybook, and automated testing with Jest."
-        ],
-        "technologies": "React.js, Next.js, TypeScript, Redux, Storybook, Jest"
-      },
-      {
-        "company": "OSAS",
-        "role": "Junior Frontend Developer",
-        "period": "09/2020 - 03/2021",
-        "highlights": [
-          "Creation, deployment, and corrective maintenance of the TruckerPay application focused on the logistics sector, using React Native for mobile, React.js for admin panels, and active REST API consumption."
-        ],
-        "technologies": "React Native, React.js, REST APIs"
-      }
-    ]
+    "items": []
   },
   "projects": {
     "title": "Featured",
@@ -234,7 +273,14 @@
       {
         "title": "R.evolution Club",
         "description": "Digital wellness, health, and quality of life platform. Full stack work on scalable applications, REST APIs, and service integrations.",
-        "tags": ["React.js", "TypeScript", "Node.js", "Fastify", "Prisma", "PostgreSQL"],
+        "tags": [
+          "React.js",
+          "TypeScript",
+          "Node.js",
+          "Fastify",
+          "Prisma",
+          "PostgreSQL"
+        ],
         "deployUrl": "https://revolutionclub.com.br/",
         "imageUrl": "/projects/revolution.jpg",
         "imageAlt": "R.evolution Club website preview"
@@ -242,7 +288,14 @@
       {
         "title": "Azul por Assinatura",
         "description": "Monthly auto insurance subscription in partnership with Azul Seguros and Itaú. Quote, purchase, logged-in journeys, and high-conversion landing pages.",
-        "tags": ["React.js", "Next.js", "TypeScript", "Storybook", "Jest", "GCP"],
+        "tags": [
+          "React.js",
+          "Next.js",
+          "TypeScript",
+          "Storybook",
+          "Jest",
+          "GCP"
+        ],
         "deployUrl": "https://assinatura.azulseguros.com.br/",
         "imageUrl": "/projects/azul-assinatura.jpg",
         "imageAlt": "Azul por Assinatura website preview"
@@ -250,7 +303,13 @@
       {
         "title": "Auto Fácil Itaú",
         "description": "Monthly auto insurance for Itaú customers with special conditions. Digital quote and purchase flows with a focus on performance.",
-        "tags": ["React.js", "Next.js", "TypeScript", "Java", "REST APIs"],
+        "tags": [
+          "React.js",
+          "Next.js",
+          "TypeScript",
+          "Java",
+          "REST APIs"
+        ],
         "deployUrl": "https://autofacilitau.azulseguros.com.br/",
         "imageUrl": "/projects/auto-facil-itau.jpg",
         "imageAlt": "Auto Fácil Itaú website preview"
